@@ -27,7 +27,7 @@
     "editor.wordBasedSuggestions": "off"
   },
   "python.createEnvironment.trigger": "off",
-  "chat.disableAIFeatures": true,
+  "chat.disableAIFeatures": false,
   "chat.extensionUnification.enabled": false,
   "python.analysis.aiCodeActions": {
     "implementAbstractClasses": true,
