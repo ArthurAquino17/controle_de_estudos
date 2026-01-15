@@ -1,0 +1,37 @@
+{
+  "jdk.telemetry.enabled": false,
+  "redhat.telemetry.enabled": false,
+  "explorer.confirmDelete": false,
+  "files.autoSave": "afterDelay",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "java.imports.gradle.wrapper.checksums": [
+    {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "allowed": true
+    },
+    {
+      "sha256": "9cf55ef1568bf507a9faee7a454268773537a0466665d111532a6c30a1f8258d",
+      "allowed": true
+    }
+  ],
+  "python.defaultInterpreterPath": "/bin/python3",
+  "[python]": {
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.defaultColorDecorators": "never",
+    "editor.formatOnType": true,
+    "editor.wordBasedSuggestions": "off"
+  },
+  "python.createEnvironment.trigger": "off",
+  "chat.disableAIFeatures": true,
+  "chat.extensionUnification.enabled": false,
+  "python.analysis.aiCodeActions": {
+    "implementAbstractClasses": true,
+    "generateSymbol": true,
+    "convertFormatString": true
+  }
+}
